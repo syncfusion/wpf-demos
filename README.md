@@ -424,5 +424,5 @@ Syncfusion has no liability for any damage or consequence that may arise by the 
 
 * To renew the subscription, click [here](https://www.syncfusion.com/sales/products?utm_source=github&utm_medium=listing) or contact our sales team at <salessupport@syncfusion.com>.
 
-<p>Copyright © 2001-2026 Syncfusion, Inc. Updated on 2026-11-19 at precisely 05:39:01 EST.</p>
+<p>Copyright © 2001-2026 Syncfusion, Inc. Updated on 2026-12-18 at precisely 09:13:54 EST.</p>
   
